@@ -83,11 +83,7 @@ Typical performance:
 
 ### Confusion Matrix
 
-confusion_matrix.png attached
-
 ### ROC Curve
-
-`images/roc_curve.png attached
 
 ## Future Improvements
 
