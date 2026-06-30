@@ -83,11 +83,11 @@ Typical performance:
 
 ### Confusion Matrix
 
-> Add a screenshot at `images/confusion_matrix.png`.
+confusion_matrix.png attached
 
 ### ROC Curve
 
-> Add a screenshot at `images/roc_curve.png`.
+`images/roc_curve.png attached
 
 ## Future Improvements
 
